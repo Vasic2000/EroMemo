@@ -40,12 +40,14 @@ public class GameActivity extends AppCompatActivity {
             R.drawable.card_5, R.drawable.card_6, R.drawable.card_7, R.drawable.card_8,
             R.drawable.card_9, R.drawable.card_10, R.drawable.card_11, R.drawable.card_12,
             R.drawable.card_13, R.drawable.card_14, R.drawable.card_15, R.drawable.card_16,
-            R.drawable.card_17, R.drawable.card_18, R.drawable.card_19, R.drawable.card_20,
-            R.drawable.card_21, R.drawable.card_22, R.drawable.card_23, R.drawable.card_24,
-            R.drawable.card_25, R.drawable.card_26, R.drawable.card_27, R.drawable.card_28,
-            R.drawable.card_29, R.drawable.card_30, R.drawable.card_31, R.drawable.card_32,
-            R.drawable.card_33, R.drawable.card_34, R.drawable.card_35, R.drawable.card_36,
-            R.drawable.card_37, R.drawable.card_38, R.drawable.card_39, R.drawable.card_40
+            R.drawable.card_17,
+
+//            R.drawable.card_18, R.drawable.card_19, R.drawable.card_20,
+//            R.drawable.card_21, R.drawable.card_22, R.drawable.card_23, R.drawable.card_24,
+//            R.drawable.card_25, R.drawable.card_26, R.drawable.card_27, R.drawable.card_28,
+//            R.drawable.card_29, R.drawable.card_30, R.drawable.card_31, R.drawable.card_32,
+//            R.drawable.card_33, R.drawable.card_34, R.drawable.card_35, R.drawable.card_36,
+//            R.drawable.card_37, R.drawable.card_38, R.drawable.card_39, R.drawable.card_40
     };
     private int[] cardImages;
     private Card[] cards;
